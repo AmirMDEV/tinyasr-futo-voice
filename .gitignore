@@ -1,0 +1,24 @@
+# Local signing material and credentials
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+signing.txt
+.env*
+# Toolchains, dependencies and build products
+/android-*/
+/jdk*/
+/tinyasr/
+/assets/
+/lib/
+/classes/
+/dex/
+*.apk
+*.idsig
+*.zip
+*.jar
+# Speech samples and recordings
+*.wav
+*.mp3
+*.pcm
