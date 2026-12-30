@@ -22,3 +22,5 @@ signing.txt
 *.wav
 *.mp3
 *.pcm
+!/futo-2.1/gradle/wrapper/gradle-wrapper.jar
+!/futo-2.1/*/src/main/res/raw/*.wav

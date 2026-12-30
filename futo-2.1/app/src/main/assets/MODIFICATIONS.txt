@@ -1,0 +1,1 @@
+TinyASR Voice • Modified version of FUTO Voice Input v2.1 for personal use. Includes TinyASR (Apache 2.0) and Silero VAD (MIT). See bundled license files.

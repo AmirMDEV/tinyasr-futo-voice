@@ -1,4 +1,20 @@
-# TinyASR Voice
+# TinyASR for FUTO Keyboard
+
+## FUTO Voice Input 2.1 with TinyASR
+
+[Signed APK](https://github.com/AmirMDEV/tinyasr-futo-voice/releases/download/v2.1.0/TinyASR-FUTO-2.1.apk) · [Release and checksums](https://github.com/AmirMDEV/tinyasr-futo-voice/releases/tag/v2.1.0) · [Setup and build instructions](futo-2.1/TINYASR.md)
+
+This modified build of FUTO Voice Input 2.1 includes offline TinyASR models for English, Japanese, Simplified Chinese and Traditional Chinese. It installs alongside the official app on ARM64 Android 9 and newer. Select **TinyASR · FUTO Voice 2.1** as the external voice engine in FUTO Keyboard.
+
+The APK signature and alignment passed verification. The bundled models produced text in WebAssembly sample tests. Android microphone input and keyboard switching still need device testing.
+
+The [FUTO Source First license](futo-2.1/LICENSE.md) applies to FUTO code in this directory. See the [integration notes](futo-2.1/TINYASR.md) for other licenses.
+
+---
+
+# Original TinyASR Voice 1.0 companion
+
+The following instructions and root-level source files apply to the original companion.
 
 [Download the signed APK](https://github.com/AmirMDEV/tinyasr-futo-voice/releases/download/v1.0.0/TinyASR-Voice.apk) · [SHA-256 checksum](https://github.com/AmirMDEV/tinyasr-futo-voice/releases/download/v1.0.0/SHA256SUMS)
 
@@ -53,5 +69,6 @@ https://github.com/dkaraush/tinyasr
 Silero VAD by Silero Team, MIT. https://github.com/snakers4/silero-vad
 See LICENSE and SILERO_LICENSE. The original companion code in src is
 also available under Apache-2.0.
+
 
 
